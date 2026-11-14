@@ -19,8 +19,8 @@ The Student Marks Management System provides a foundation for managing student i
 
 - **Programming Language:** C#
 - **Framework:** ASP.NET Core MVC
-- **Frontend:** HTML, CSS, JavaScript
-- **IDE:** Visual Studio Code
+- **Frontend:** CSHTML, CSS
+- **IDE:** Visual Studio 
 - **Version Control:** Git and GitHub
 
 ## Project Structure
